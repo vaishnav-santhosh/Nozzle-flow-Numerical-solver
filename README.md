@@ -9,4 +9,4 @@ Validation: Results validated within ~1% of analytical isentropic solutions.
 
 Tools Used:
 Python (NumPy, Matplotlib) 
-Developed/Tested in Google Colabmm
+Developed/Tested in Google Colab
